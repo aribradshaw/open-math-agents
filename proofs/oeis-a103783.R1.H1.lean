@@ -162,3 +162,5 @@ theorem OMA.solution : OMA.R_oeis_a103783_R1.H1 := by
     · rw [pr_ten]
       have hnum : primorial 29 * 6 - 1 = 38818159379 := by decide
       rw [hnum]; exact prime_38818159379
+
+-- Request the proof checker.
